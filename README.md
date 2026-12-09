@@ -24,7 +24,7 @@
 
 <br><br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=RusProgger&theme=onedark&no-frame=false&row=2&margin-w=12&bg_color=0d1117&column=5" width="95%" alt="trophies">
+<!-- <img src="https://github-profile-trophy.vercel.app/?username=RusProgger&theme=onedark&no-frame=false&row=2&margin-w=12&bg_color=0d1117&column=5" width="95%" alt="trophies"> -->
 
 </div>
 
